@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David's Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">DG Portfolio</div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+
+        <div class="home-text">
+            <h3>Hello, I'm</h3>
+
+            <h1>David Goodness</h1>
+
+            <h2>I am a <span class="typing"></span></h2>
+
+            <p>
+                Welcome to my personal portfolio.
+                I enjoy building websites, learning new technologies,
+                and creating beautiful user experiences.
+            </p>
+
+            <div class="buttons">
+                <a href="#" class="btn">Download CV</a>
+                <a href="#contact" class="btn btn2">Hire Me</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+
+        </div>
+
+        <div class="home-image">
+            <img src="assets/profile.jpg" alt="Profile Photo">
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+
+            <img src="assets/profile.jpg" alt="Profile">
+
+            <div class="about-text">
+
+                <h3>Who Am I?</h3>
+
+                <p>
+                    My name is David Goodness.
+                    I am passionate about web development,
+                    programming and technology.
+                    I enjoy learning new skills and creating
+                    professional websites that are modern,
+                    responsive and user-friendly.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section class="skills" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">
+                <h4>HTML</h4>
+                <div class="bar"><span class="html"></span></div>
+            </div>
+
+            <div class="skill">
+                <h4>CSS</h4>
+                <div class="bar"><span class="css"></span></div>
+            </div>
+
+            <div class="skill">
+                <h4>JavaScript</h4>
+                <div class="bar"><span class="javascript"></span></div>
+            </div>
+
+            <div class="skill">
+                <h4>Python</h4>
+                <div class="bar"><span class="python"></span></div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section class="projects" id="projects">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <i class="fas fa-laptop-code"></i>
+                <h3>Portfolio Website</h3>
+                <p>A modern responsive portfolio website.</p>
+                <a href="improved.html" class="btn">
+                    open improved portfolio
+                </a>
+            </div>
+
+            <div class="project-card">
+                <i class="fas fa-calculator"></i>
+                <h3>Calculator App</h3>
+                <p>A beautiful calculator created with HTML, CSS and JavaScript.</p>
+                <a href="calculator.html" class="btn">
+                    open calculator
+                </a>
+            </div>
+
+            <div class="project-card">
+                <i class="fas fa-university"></i>
+                <h3>Bank Dashboard</h3>
+                <p>A modern banking dashboard with login and transactions.</p>
+                <a href="professional login page.html" class="btn">
+                    open banking app
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Email Address">
+
+            <textarea rows="6" placeholder="Write your message"></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 David Goodness | All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
