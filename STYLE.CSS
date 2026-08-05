@@ -1,0 +1,311 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:#fff;
+    line-height:1.6;
+}
+
+/* Navigation */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:#111827;
+    z-index:1000;
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:25px;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#38bdf8;
+}
+
+.menu-btn{
+    display:none;
+    font-size:28px;
+    cursor:pointer;
+}
+
+/* Home */
+.home{
+    max-width:1200px;
+    margin:auto;
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    padding:120px 20px 40px;
+}
+
+.home-text{
+    flex:1;
+}
+
+.home-text h1{
+    font-size:55px;
+    margin:10px 0;
+}
+
+.home-text h2{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.typing{
+    color:#38bdf8;
+}
+
+.home-text p{
+    margin-bottom:25px;
+    color:#d1d5db;
+}
+
+.home-image{
+    flex:1;
+    text-align:center;
+}
+
+.home-image img{
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #38bdf8;
+    box-shadow:0 0 30px rgba(56,189,248,.4);
+}
+
+/* Buttons */
+.btn{
+    display:inline-block;
+    background:#38bdf8;
+    color:#fff;
+    padding:12px 30px;
+    border-radius:8px;
+    text-decoration:none;
+    margin-right:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.btn2{
+    background:transparent;
+    border:2px solid #38bdf8;
+}
+
+/* Social Icons */
+.social-icons{
+    margin-top:30px;
+}
+
+.social-icons a{
+    display:inline-flex;
+    width:45px;
+    height:45px;
+    background:#1e293b;
+    color:#38bdf8;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    margin-right:10px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:#38bdf8;
+    color:#fff;
+}
+
+/* Sections */
+section{
+    padding:80px 20px;
+}
+
+.section-title{
+    text-align:center;
+    font-size:38px;
+    margin-bottom:50px;
+    color:#38bdf8;
+}
+
+/* About */
+.about-container{
+    max-width:1100px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    gap:50px;
+    flex-wrap:wrap;
+}
+
+.about-container img{
+    width:280px;
+    border-radius:20px;
+}
+
+.about-text{
+    flex:1;
+}
+
+/* Skills */
+.skills-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.skill{
+    margin-bottom:25px;
+}
+
+.skill h4{
+    margin-bottom:8px;
+}
+
+.bar{
+    background:#1e293b;
+    height:12px;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.bar span{
+    display:block;
+    height:100%;
+    background:#38bdf8;
+}
+
+.html{width:95%;}
+.css{width:90%;}
+.javascript{width:80%;}
+.python{width:85%;}
+
+/* Projects */
+.project-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card i{
+    font-size:45px;
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+/* Contact */
+form{
+    max-width:700px;
+    margin:auto;
+}
+
+form input,
+form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:10px;
+    background:#1e293b;
+    color:#fff;
+}
+
+form button{
+    border:none;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#111827;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.home{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.nav-links{
+    display:none;
+}
+
+.menu-btn{
+    display:block;
+}
+
+.home-text h1{
+    font-size:40px;
+}
+
+.home-image img{
+    width:250px;
+    height:250px;
+}
+
+.about-container{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
